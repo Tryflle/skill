@@ -1,2 +1,2 @@
 # skill
-so people can document my skill issues
+so people can document all of our skill issues
